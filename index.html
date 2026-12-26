@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday Santhosh ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#08070c;color:#fff0dd;
+ font-family:Georgia,serif;text-align:center;
+}
+section{padding:65px 18px;min-height:90vh;
+ display:flex;flex-direction:column;
+ justify-content:center;align-items:center}
+h1{font-size:42px;color:#e8c98a;font-weight:normal}
+h2{font-size:30px;color:#e8c98a;font-weight:normal}
+p{line-height:1.8;color:#dfcfc5}
+button{
+ padding:14px 25px;border:1px solid #e8c98a;
+ border-radius:30px;background:#d9b979;
+ color:#171016;font-size:16px;margin:15px;cursor:pointer
+}
+.logo{width:170px;border-radius:50%;
+ box-shadow:0 0 35px #d9b97955}
+.cake{font-size:100px;margin:20px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;
+ gap:12px;width:100%;max-width:500px}
+.gallery img{width:100%;height:220px;
+ object-fit:cover;border-radius:14px;
+ border:1px solid #b99a67}
+.gallery img:first-child{grid-column:span 2;height:300px}
+.card{background:#1c151e;border:1px solid #9d8058;
+ border-radius:18px;padding:25px;max-width:500px}
+.script{font-style:italic;color:#edb6c9}
+#message{display:none;color:#f4d8a4}
+</style>
+</head>
+<body>
+
+<section>
+<img class="logo" src="22175.png" alt="SK moon">
+<p>✦ A LITTLE SURPRISE MADE FOR YOU ✦</p>
+<h1>Happy Birthday<br><span class="script">Santhosh</span></h1>
+<p>A little world of memories, wishes and surprises awaits you.</p>
+<button onclick="document.getElementById('cake').scrollIntoView({behavior:'smooth'})">
+Open Your Surprise ♡
+</button>
+</section>
+
+<section id="cake">
+<p>✦ YOUR SPECIAL DAY ✦</p>
+<h2>Make a Wish!</h2>
+<div id="candles">🕯️ 🕯️ 🕯️</div>
+<div class="cake">🎂</div>
+<p id="instruction">Tap below to blow out your birthday candles!</p>
+<button id="blow" onclick="blowCandles()">Blow Out Candles ✨</button>
+<h2 id="message">Your wish is sent to the stars! 🌙</h2>
+<p id="wish" style="display:none">May your year be filled with happiness, success and beautiful memories. ❤️</p>
+</section>
+
+<section>
+<p>✦ OUR LITTLE MEMORIES ✦</p>
+<h2>Moments to Remember</h2>
+<p>Some memories are simply too special to forget.</p>
+<div class="gallery">
+<img src="22674.png" alt="Memory one">
+<img src="22675.jpg" alt="Memory two">
+<img src="22672.jpg" alt="Memory three">
+<img src="22676.jpg" alt="Memory four">
+</div>
+</section>
+
+<section>
+<p>✦ A LITTLE NOTE ✦</p>
+<h2>Dear Santhosh,</h2>
+<div class="card">
+<p>Happy Birthday! ❤️</p>
+<p>I hope your special day brings you lots of happiness and countless reasons to smile.</p>
+<p>Thank you for being part of so many beautiful memories. May all your dreams grow closer and may this new year bring you success, peace and joy.</p>
+<p>Keep smiling and enjoy your special day!</p>
+<h2 class="script">With love, Kirtana ♡</h2>
+</div>
+<button onclick="window.scrollTo({top:0,behavior:'smooth'})">
+Back to the Beginning ↑
+</button>
+</section>
+
+<footer style="padding:25px;color:#b99a67">
+MADE WITH LOVE ♡ JUST FOR SANTHOSH
+</footer>
+
+<script>
+function blowCandles(){
+ document.getElementById('candles').innerHTML='✨ ✨ ✨';
+ document.getElementById('instruction').innerText='Wish made!';
+ document.getElementById('message').style.display='block';
+ document.getElementById('wish').style.display='block';
+ document.getElementById('blow').innerText='Happy Birthday! ❤️';
+}
+</script>
+</body>
+</html>
